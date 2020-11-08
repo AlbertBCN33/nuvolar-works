@@ -1,0 +1,48 @@
+{
+	"SEARCH": {
+		"MENU_TITLE": "Search",
+		"SEARCH_TITLE": "Search users",
+		"SEARCH_PLACEHOLDER": "Username",
+		"SEARCH_LIST_TITLE": "Users list",
+		"SEARCH_LIST_SUBTITLE": "Users that matched the search criteria",
+		"SEARCH_LIST_NO_RESULTS": "No results found"
+	},
+	"THEME": {
+		"MENU_TITLE": "Theme",
+		"AVAILABLE_THEMES": {
+			"default": "Default",
+			"dark": "Dark"
+		}
+	},
+	"UI_COMPONENTS": {
+		"SPINNER": "LOADING",
+		"EXCEPTIONS": {
+			"CLOSE": "Close",
+			"401": "Unauthorized",
+			"403": "Forbidden",
+			"404": "Not found",
+			"500": "Error",
+			"503": "Service unavailable"
+		}
+	},
+	"LANGUAGES": {
+		"LANGUAGE": "Language",
+		"AVAILABLE_LANGS": {
+			"ca": "Catalan",
+			"es": "Spanish",
+			"en": "English"
+		}
+	},
+	"DETAIL": {
+		"REPOS_TITLE": "Repositories",
+		"FOLLOWERS_TITLE": "Followers",
+		"FIELDS": {
+			"blog": "Blog",
+			"company": "Company",
+			"twitter_username": "Twitter",
+			"created_at": "Creation date",
+			"url": "Github URL",
+			"email": "Email"
+		}
+	}
+}

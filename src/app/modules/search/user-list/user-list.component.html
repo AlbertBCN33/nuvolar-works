@@ -1,0 +1,31 @@
+<div class="card shadow p-3">
+	<!-- Title -->
+	<nv-title label="SEARCH.SEARCH_LIST_TITLE"></nv-title>
+	<!-- Subtitle -->
+	<h5 class="subtitle">{{'SEARCH.SEARCH_LIST_SUBTITLE' | translate}}</h5>
+
+	<!-- Search results -->
+	<section class="mt-5">
+
+		<!-- No data -->
+		<h5 *ngIf="usersList.length === 0">{{'SEARCH.SEARCH_LIST_NO_RESULTS' | translate}}</h5>
+
+		<!-- Data -->
+		<div *ngIf="usersList.length > 0" class="row">
+			<div *ngFor="let user of usersList;" class="col-lg-4 col-md-6 col-sm-6 col-xs-12 mb-4">
+				<div class="card user-list" (click)="detail(user.username)">
+					<div class="avatar-container">
+						<div class="avatar" style="background-image:url({{user.avatar_url}})"></div>
+					</div>
+					<h5 class="card-title text-truncate" [title]="user.username">{{user.username}}</h5>
+				</div>
+			</div>
+
+			<!-- Pagination -->
+			<div class="col-12">
+				<nv-pagination [pagination]="pagination" (pageChanged)="updatePage($event)"></nv-pagination>
+			</div>
+		</div>
+	</section>
+
+</div>

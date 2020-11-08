@@ -1,0 +1,22 @@
+.nv-pagination
+	.pagination
+		align-items: center
+
+		.page-item
+			padding: 0.3em
+
+			&.active
+				.page-link
+					color: var(--pagination-text-active)
+					background-color: var(--pagination-background-active)
+			&.disabled
+				pointer-events: none
+				.page-link
+					color: var(--pagination-text-disabled)
+			&:hover:not(.disabled)
+				cursor: pointer
+
+			.page-link
+				border-color: var(--pagination-text)
+				color: var(--pagination-text)
+				background-color: var(--pagination-background)

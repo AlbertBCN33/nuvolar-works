@@ -1,0 +1,15 @@
+<div class="card shadow p-3 mb-5">
+
+	<nv-title label="SEARCH.SEARCH_TITLE"></nv-title>
+
+	<form [formGroup]="searchForm">
+		<div id="user-search" class="input-group input-group-lg">
+			<input type="text" class="form-control" [placeholder]="'SEARCH.SEARCH_PLACEHOLDER' | translate" formControlName="username" (ngModelChange)="changed()">
+			<div class="input-group-append">
+				<span *ngIf="!searchForm.controls['username'].value" class="input-group-text fas fa-search"></span>
+				<span *ngIf="searchForm.controls['username'].value" class="input-group-text fas fa-times" (click)="reset()"></span>
+			</div>
+		</div>
+	</form>
+
+</div>

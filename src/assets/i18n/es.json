@@ -1,0 +1,48 @@
+{
+	"SEARCH": {
+		"MENU_TITLE": "Buscar",
+		"SEARCH_TITLE": "Buscar usuarios",
+		"SEARCH_PLACEHOLDER": "Nombre de usuario",
+		"SEARCH_LIST_TITLE": "Listado de ususarios",
+		"SEARCH_LIST_SUBTITLE": "Usuarios que coincidieron con los criterios de búsqueda",
+		"SEARCH_LIST_NO_RESULTS": "No se han encontrado resultados"
+	},
+	"THEME": {
+		"MENU_TITLE": "Tema",
+		"AVAILABLE_THEMES": {
+			"default": "Por defecto",
+			"dark": "Oscuro"
+		}
+	},
+	"UI_COMPONENTS": {
+		"SPINNER": "CARGANDO",
+		"EXCEPTIONS": {
+			"CLOSE": "Cerrar",
+			"401": "No autorizado",
+			"403": "Acceso prohibido",
+			"404": "No se ha encontrado el recurso",
+			"500": "Error",
+			"503": "Servicio no disponible"
+		}
+	},
+	"LANGUAGES": {
+		"LANGUAGE": "Idioma",
+		"AVAILABLE_LANGS": {
+			"ca": "Catalán",
+			"es": "Español",
+			"en": "Inglés"
+		}
+	},
+	"DETAIL": {
+		"REPOS_TITLE": "Repositorios",
+		"FOLLOWERS_TITLE": "Seguidores",
+		"FIELDS": {
+			"blog": "Blog",
+			"company": "Empresa",
+			"twitter_username": "Twitter",
+			"created_at": "Fecha creación",
+			"url": "Github URL",
+			"email": "Email"
+		}
+	}
+}

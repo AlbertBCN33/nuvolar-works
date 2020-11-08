@@ -1,0 +1,36 @@
+#main-navbar
+	background-color: var(--navbar-background)
+	box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)
+
+	.nav-item
+		padding: .5em .8em
+		color: var(--navbar-text)
+		font-size: 1.7em
+		position: relative
+		&:hover
+			cursor: pointer
+
+	// Bottom border
+	.nav-item:after
+		border-bottom: 3px solid transparent
+		position: absolute
+		content: ""
+		bottom: -0.5rem
+		left: 0
+		width: 0%
+	.nav-item:hover:after,
+	.nav-item.active:after
+		border-color: var(--navbar-underline)
+		width: 100%
+		transition: width 0.2s, border-color 0.5s
+
+	// Toggle button
+	.navbar-toggler
+		color: #ffffff
+		border-color: #ffffff
+		&:focus
+			outline: none
+
+	@media only screen and (max-width: 768px)
+		.navbar-collapse:not(.show)
+			display: none

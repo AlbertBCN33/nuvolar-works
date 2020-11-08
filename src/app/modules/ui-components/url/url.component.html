@@ -1,0 +1,10 @@
+<div class="form-group nv-link-container" [formGroup]="fg">
+    <h5 class="form-title">{{label | translate}}</h5>
+	<a
+		[href]="fg && fg.controls[fcName] ? fg.controls[fcName].value : ''"
+		target="blank"
+		class="nv-link" 
+		[id]="identifier">
+		{{fg && fg.controls[fcName] ? fg.controls[fcName].value : ''}}
+	</a>
+</div>

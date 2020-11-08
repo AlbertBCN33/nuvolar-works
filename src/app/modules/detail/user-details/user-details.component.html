@@ -1,0 +1,78 @@
+<section class="details-container card shadow p-3">
+
+	<!-- Avatar -->
+	<div class="avatar-container">
+		<div class="avatar" style="background-image:url({{userDetails.avatar_url}})"></div>
+	</div>
+
+	<!-- Details -->
+	<div class="info-container">
+		<nv-title [label]="userDetails.name"></nv-title>
+		<h4 *ngIf="userDetails.location" class="subtitle">{{userDetails.location}}</h4>
+		<h6 *ngIf="userDetails.bio" class="subtitle">{{userDetails.bio}}</h6>
+
+		<form [formGroup]="detailsForm">
+			<div class="row mt-4">
+
+				<nv-input 
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="email"
+					label="DETAIL.FIELDS.email"
+					placeholder="email"
+					identifier="email"
+					disable="true">
+				</nv-input>
+
+				<nv-url 
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="blog"
+					label="DETAIL.FIELDS.blog"
+					identifier="blog">
+				</nv-url>
+
+				<nv-url 
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="url"
+					label="DETAIL.FIELDS.url"
+					identifier="url">
+				</nv-url>
+
+				<nv-input 
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="company"
+					label="DETAIL.FIELDS.company"
+					placeholder="company"
+					identifier="company"
+					disable="true">
+				</nv-input>
+
+				<nv-input 
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="twitter_username"
+					label="DETAIL.FIELDS.twitter_username"
+					placeholder="twitter_username"
+					identifier="twitter_username"
+					disable="true">
+				</nv-input>
+
+				<nv-datepicker
+					class="col-lg-4 col-md-6 col-sm-12"
+					[fg]="detailsForm"
+					fcName="created_at"
+					label="DETAIL.FIELDS.created_at"
+					placeholder="created_at"
+					identifier="created_at"
+					disable="true">
+				</nv-datepicker>
+
+
+			</div>
+		</form>
+	</div>
+
+</section>

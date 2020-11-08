@@ -1,0 +1,33 @@
+<nav *ngIf="_pagination" class="nv-pagination">
+
+	<!-- Pages -->
+	<ul class="pagination justify-content-center">
+
+		<!-- First page -->
+		<li class="page-item" [ngClass]="{disabled: _pagination.page === 1}" (click)="changePage(1)">
+			<span class="page-link border-0 fas fa-step-backward"></span>
+		</li>
+
+		<!-- Previous page -->
+		<li class="page-item d-none d-sm-block" [ngClass]="{disabled: _pagination.page === 1}" (click)="changePage(_pagination.page-1)">
+			<span class="page-link border-0 fas fa-chevron-left"></span>
+		</li>
+
+		<!-- Pages -->
+		<li *ngFor="let page of pages;" class="page-item page-number" [ngClass]="{active: _pagination.page === page}" (click)="changePage(page)">
+			<span class="page-link rounded-circle">{{page}}</span>
+		</li>
+
+		<!-- Next page -->
+		<li class="page-item d-none d-sm-block" [ngClass]="{disabled: _pagination.page === countPages}" (click)="changePage(_pagination.page+1)">
+			<span class="page-link border-0 fas fa-chevron-right"></span>
+		</li>
+
+		<!-- Last page -->
+		<li class="page-item" [ngClass]="{disabled: _pagination.page === countPages}" (click)="changePage(countPages)">
+			<span class="page-link border-0 fas fa-step-forward"></span>
+		</li>
+
+	</ul>
+
+</nav>

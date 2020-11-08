@@ -1,0 +1,29 @@
+<section class="followers-container card shadow p-3">
+	<!-- Title -->
+	<nv-title label="DETAIL.FOLLOWERS_TITLE"></nv-title>
+
+	<!-- Followers -->
+	<section class="mt-3">
+
+		<!-- No data -->
+		<h5 *ngIf="userFollowers.length === 0">{{'SEARCH.SEARCH_LIST_NO_RESULTS' | translate}}</h5>
+
+		<!-- Data -->
+		<div *ngIf="paginatedFollowers.length > 0">
+			<ul class="list-group list-group-flush">
+				<li *ngFor="let follower of paginatedFollowers;" class="list-group-item">
+					<div class="row align-items-center">
+						<div class="col-3 col-sm-4 col-md-2"><div class="avatar" style="background-image:url({{follower.avatar_url}})"></div></div>
+						<a class="fas fa-external-link-alt col-2 col-sm-1" [href]="follower.html_url" target="_blank"></a>
+						<h5 class="text-truncate mb-0 col-7 col-sm-7 col-md-9" [title]="follower.login">{{follower.login}}</h5>
+					</div>
+				</li>
+			</ul>
+
+			<!-- Pagination -->
+			<nv-pagination [pagination]="pagination" (pageChanged)="updatePage($event)"></nv-pagination>
+		</div>
+
+	</section>
+
+</section>

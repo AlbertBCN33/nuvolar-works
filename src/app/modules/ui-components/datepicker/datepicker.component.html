@@ -1,0 +1,18 @@
+<div class="form-group nv-datepicker">
+    <h5 class="form-title">{{label | translate}}</h5>
+    <div [formGroup]="fg" class="input-group">
+		<div class="input-group-prepend">
+			<i 
+				class="btn icon fas fa-calendar"
+				[ngClass]="{disabled: fg && fg.controls[fcName] && fg.controls[fcName].disabled}"
+				(click)="d.toggle()">
+			</i>
+      	</div>
+		<input 
+			#d="ngbDatepicker"
+			class="form-control"
+			placeholder="dd/mm/yyyy" 
+			ngbDatepicker
+			[formControlName]="fcName">
+    </div>
+</div>

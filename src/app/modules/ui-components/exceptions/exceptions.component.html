@@ -1,0 +1,16 @@
+<div class="modal-body">
+	
+	<div *ngFor="let exception of exceptions" class="nv-exception mb-3">
+		<i 
+			class="icon fa " 
+			[ngClass]="{
+				'fa-check-circle text-success': exception.severity === 1,
+				'fa-exclamation-circle text-danger ': exception.severity === 2
+			}"
+		></i>
+		<h3 class="mb-0" [ngClass]="{'text-success': exception.severity === 1, 'text-danger': exception.severity === 2}">{{exception.title | translate}}</h3>
+	</div>
+</div>
+<div class="modal-footer nv-exception-footer p-3">
+	<h5 class="mb-0 m-0" (click)="closeModal()">{{'UI_COMPONENTS.EXCEPTIONS.CLOSE' | translate | uppercase}}</h5>
+</div>

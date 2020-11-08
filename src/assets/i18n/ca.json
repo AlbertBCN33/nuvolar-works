@@ -1,0 +1,48 @@
+{
+	"SEARCH": {
+		"MENU_TITLE": "Cerca",
+		"SEARCH_TITLE": "Cercar usuaris",
+		"SEARCH_PLACEHOLDER": "Nom d'usuari",
+		"SEARCH_LIST_TITLE": "Llista d'usuaris",
+		"SEARCH_LIST_SUBTITLE": "Usuaris que coincideixen amb els criteris de cerca",
+		"SEARCH_LIST_NO_RESULTS": "No s'han trobat resultats"
+	},
+	"THEME": {
+		"MENU_TITLE": "Tema",
+		"AVAILABLE_THEMES": {
+			"default": "Per defecte",
+			"dark": "Fosc"
+		}
+	},
+	"UI_COMPONENTS": {
+		"SPINNER": "Carregant",
+		"EXCEPTIONS": {
+			"CLOSE": "Tancar",
+			"401": "No autoritzat",
+			"403": "Accés prohibit",
+			"404": "No s'ha pogut trobar el recurs",
+			"500": "Error",
+			"503": "Servei no disponible"
+		}
+	},
+	"LANGUAGES": {
+		"LANGUAGE": "Idioma",
+		"AVAILABLE_LANGS": {
+			"ca": "Català",
+			"es": "Espanyol",
+			"en": "Anglès"
+		}
+	},
+	"DETAIL": {
+		"REPOS_TITLE": "Repositoris",
+		"FOLLOWERS_TITLE": "Seguidors",
+		"FIELDS": {
+			"blog": "Blog",
+			"company": "Empresa",
+			"twitter_username": "Twitter",
+			"created_at": "Data creació",
+			"url": "Github URL",
+			"email": "Email"
+		}
+	}
+}

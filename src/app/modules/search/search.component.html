@@ -1,0 +1,7 @@
+<div class="container p-3">
+	<!-- Search -->
+	<nv-user-search (usernameEmit)="usernameChanged($event)"></nv-user-search>
+	
+	<!-- Results -->
+	<nv-user-list [username]="username"></nv-user-list>
+</div>
