@@ -6,8 +6,15 @@
 		<div id="user-search" class="input-group input-group-lg">
 			<input type="text" class="form-control" [placeholder]="'SEARCH.SEARCH_PLACEHOLDER' | translate" formControlName="username" (ngModelChange)="changed()">
 			<div class="input-group-append">
-				<span *ngIf="!searchForm.controls['username'].value" class="input-group-text fas fa-search"></span>
-				<span *ngIf="searchForm.controls['username'].value" class="input-group-text fas fa-times" (click)="reset()"></span>
+				<span class="input-group-text">
+					<i 
+						class="fa" 
+						[ngClass]="{
+							'fa-search': !searchForm.controls['username'].value,
+							'fa-times pointer': searchForm.controls['username'].value
+						}" 
+						(click)="searchForm.controls['username'].value ? reset() : null"></i>
+				</span>
 			</div>
 		</div>
 	</form>
